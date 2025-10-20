@@ -9,7 +9,7 @@ export default defineConfig(() => {
     
   return {
     plugins: [react()],
-    base : "https://github.com/emmrerol/EmreErol-Challenge",
+    base : "/EmreErol-Challenge/",
     build: {
       outDir: "dist",
       assetsDir: "assets",
